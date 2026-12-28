@@ -1,18 +1,76 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>أوراد المسلم — تحميل</title><meta name="description" content="تطبيق أندرويد لمتابعة الورد اليومي والأذكار ومواقيت الصلاة والمصحف">
-<meta property="og:title" content="أوراد المسلم"><meta property="og:description" content="الورد اليومي، الأذكار، مواقيت الصلاة والأذان، القبلة، والمصحف — لأندرويد">
-<style>body{margin:0;font-family:system-ui,Tahoma,sans-serif;background:#F4F1EA;color:#1d2a22;line-height:1.8}
-.w{max-width:520px;margin:0 auto;padding:22px 16px 40px}.c{background:#fff;border-radius:20px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.07);margin-bottom:14px}
-h1{font-size:1.55rem;margin:.1em 0}h2{font-size:1.1rem;margin:.2em 0;color:#1f6f54}p,li{color:#4b5a51}ul{padding-inline-start:20px;margin:6px 0}
-a.b{display:block;background:#1f6f54;color:#fff;text-decoration:none;font-weight:800;font-size:1.1rem;border-radius:14px;padding:14px;text-align:center;margin-top:14px}
-small{color:#7c897f}.t{text-align:center}</style></head><body><div class="w">
-<div class="c t"><div style="font-size:52px">🕌</div><h1>أوراد المسلم</h1><p>تابع وردك اليومي: الصلوات والسنن، الأذكار، الورد القرآني بالأرباع، مع مواقيت الصلاة والأذان والقبلة.</p>
-<a class="b" href="Awrady.apk" download>⬇️ تحميل التطبيق (أندرويد)</a>
-<p><small>الإصدار <span id="vn">…</span> · بعد التحميل افتح الملف واختر «تثبيت». إن طلب الهاتف السماح بالتثبيت من هذا المصدر فاسمح به مرة واحدة.</small></p>
-<p style="background:#fff4d6;border:1px solid #e6c46a;border-radius:12px;padding:10px 12px;line-height:1.8"><small><b>تنبيه لمن ثبّت إصدارًا قبل 3.07:</b> الإصدار الجديد بتوقيع جديد ولا يُثبَّت فوق القديم. احفظ نسخة احتياطية من داخل التطبيق القديم أولًا، ثم احذفه، وثبّت الجديد واسترجع النسخة الاحتياطية.</small></p></div>
-<div class="c"><h2>ما الجديد</h2><div id="nt" style="white-space:pre-line;color:#4b5a51">…</div></div>
-<div class="c"><h2>المميزات</h2><ul><li>قائمة ورد تبنيها بنفسك: صلوات، سنن، أذكار، نوافل، مع تذكير لكل بند</li><li>مواقيت الصلاة والأذان، والقبلة من موقعك الحالي</li><li>أذكار الصباح والمساء والنوم وبعد الصلاة</li><li>مصحف بخط المدينة مع علامة الوقوف وعدّ الأرباع ومقارنة الأيام والختمات</li><li>يعمل دون إنترنت، وبياناتك تبقى على هاتفك فقط</li></ul></div>
-<div class="c t"><a href="privacy.html" style="color:#1f6f54">سياسة الخصوصية</a><br><small>DOT للبرمجيات التفاعلية</small></div></div>
-<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('vn').textContent=j.n;document.getElementById('nt').textContent=j.t}).catch(()=>{})</script>
+<title>أورادي — رفيقك اليومي لمحاسبة النفس</title>
+<meta name="description" content="أورادي: وردك اليومي وصلواتك وأذكارك وقرآنك في مكان واحد، لتحاسب نفسك كل يوم وتثبت على العمل الصالح. تطبيق أندرويد مجاني.">
+<meta property="og:title" content="أورادي — رفيقك اليومي لمحاسبة النفس">
+<meta property="og:description" content="الورد اليومي، الصلاة والأذان، الأذكار، ومصحف المجمع — لأندرويد">
+<meta property="og:image" content="https://awrady-app.github.io/assets/img/aw_home.jpg">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+
+<header class="hero">
+  <div class="logo"><img src="assets/img/awrady.svg" alt=""></div>
+  <h1>أورادي</h1>
+  <p class="sub">رفيقك اليومي لمحاسبة النفس: وردك، وصلاتك، وأذكارك، وقرآنك… في مكان واحد.</p>
+  <p class="q">«حاسبوا أنفسكم قبل أن تُحاسَبوا»<small>عمر بن الخطاب رضي الله عنه</small></p>
+  <a class="go" href="#download">تحميل التطبيق مجانًا</a>
+</header>
+
+<main class="w">
+
+<section class="sec">
+  <div class="orn">✦</div>
+  <h2>المميزات</h2>
+  <p class="lead">كل ما تحتاجه لتبني يومك على طاعة الله، وتعرف في آخره أين أحسنت وأين قصّرت.</p>
+  <div class="grid">
+    <div class="f"><div class="ic">📋</div><h3>ورد يومي تبنيه بنفسك</h3><p>الصلوات والسنن الرواتب والأذكار والنوافل، بالعدد الذي تريده، مع تذكير لكل بند في وقته.</p></div>
+    <div class="f"><div class="ic">📊</div><h3>محاسبة ومتابعة</h3><p>نسبة إنجاز اليوم أمامك، وما فاتك يظهر في حينه، ومتابعة تقارن الأيام والبنود جنبًا إلى جنب.</p></div>
+    <div class="f"><div class="ic">🕌</div><h3>الصلاة في وقتها</h3><p>مواقيت الصلاة حسب موقعك، والأذان، والصامت بعد الأذان، والقبلة، وتسجيل صلاتك: جماعة أو منفردًا أو قضاءً أو مسافرًا.</p></div>
+    <div class="f"><div class="ic">📿</div><h3>الأذكار كاملة</h3><p>أذكار الصباح والمساء والنوم وبعد الصلاة، بعدّاد لكل ذكر، وتعود من جديد في وقتها تلقائيًا.</p></div>
+    <div class="f"><div class="ic">📖</div><h3>مصحف المجمع</h3><p>صفحات مصحف مجمع الملك فهد بخطّه، مع علامة الوقوف، والورد بالأرباع، والختمات، وخواطر التدبر، والمتشابهات، والبحث.</p></div>
+    <div class="f"><div class="ic">🌙</div><h3>الصيام والضحى والجمعة</h3><p>أيام الصيام المسنونة تظهر في وردك في وقتها، مع وقت مستقل لصلاة الضحى، وورد خاص بيوم الجمعة.</p></div>
+    <div class="f"><div class="ic">🔒</div><h3>خصوصيتك محفوظة</h3><p>بياناتك على هاتفك فقط، ونسخة احتياطية بيدك. ويعمل دون إنترنت بعد تحميل صفحات المصحف أول مرة.</p></div>
+    <div class="f"><div class="ic">🌐</div><h3>عربي وإنجليزي</h3><p>واجهة كاملة بالعربية والإنجليزية، ووضع ليلي مريح للعين.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="orn">✦</div>
+  <h2>كيف يعينك على تزكية نفسك؟</h2>
+  <p class="lead">التزكية عمل يومي صغير يتكرر، وأورادي يجعل هذا العمل واضحًا أمامك.</p>
+  <div class="why">
+    <div class="it"><div class="n">١</div><div><h3>ترى يومك بصدق</h3><p>كل بند في وردك له علامة: تمّ أو بقي أو فات. فتعرف تقصيرك في يومه، قبل أن يتراكم.</p></div></div>
+    <div class="it"><div class="n">٢</div><div><h3>تثبت على القليل الدائم</h3><p>تختار وردًا تقدر عليه، ثم تتابع ثباتك عليه يومًا بعد يوم، وتقارن أسبوعك بما قبله.</p></div></div>
+    <div class="it"><div class="n">٣</div><div><h3>تعيش مع القرآن</h3><p>وردك القرآني يُحسب بالأرباع من حيث وقفت، وتكتب خاطرتك على الآية التي استوقفتك.</p></div></div>
+    <div class="it"><div class="n">٤</div><div><h3>تبدأ يومك بالمحاسبة</h3><p>كل فتح للتطبيق يذكّرك بكلمة عمر رضي الله عنه في محاسبة النفس، ثم يأخذك إلى ورد وقتك.</p></div></div>
+    <p class="hd">«أحبُّ الأعمال إلى الله أدومُها وإن قلّ»<small>متفق عليه</small></p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="orn">✦</div>
+  <h2>من داخل التطبيق</h2>
+  <div class="shots">
+    <div class="ph"><div class="fr"><img src="assets/img/aw_home.jpg" alt="الورد اليومي" loading="lazy"></div><span>وردك اليومي</span></div>
+    <div class="ph"><div class="fr"><img src="assets/img/aw_az.jpg" alt="الأذكار" loading="lazy"></div><span>الأذكار بعدّاد</span></div>
+    <div class="ph"><div class="fr"><img src="assets/img/aw_mq.jpg" alt="المصحف" loading="lazy"></div><span>مصحف المجمع</span></div>
+  </div>
+</section>
+
+<section class="dl" id="download">
+  <h2>حمّل أورادي الآن</h2>
+  <p>مجاني تمامًا، بلا إعلانات، لأجهزة أندرويد.</p>
+  <a class="btn" href="Awrady.apk" download>⬇️ تحميل التطبيق</a>
+  <div class="v">الإصدار <span id="vn">…</span></div>
+  <ol class="steps">
+    <li>بعد التحميل افتح الملف واختر «تثبيت».</li>
+    <li>إن طلب الهاتف السماح بالتثبيت من هذا المصدر، فاسمح به مرة واحدة.</li>
+    <li>لمن لديه إصدار أقدم من 3.07: احفظ نسخة احتياطية، ثم احذفه وثبّت الجديد.</li>
+  </ol>
+</section>
+
+<a class="other" href="mushaf/"><div class="lg"><img src="assets/img/mushaf.svg" alt=""></div><div><b>المصحف الكبير</b><span>مصحف المجمع بخط كبير واضح، للقراءة والختم براحة.</span></div></a>
+
+<p class="ft"><a href="privacy.html">سياسة الخصوصية</a> · DOT للبرمجيات التفاعلية</p>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('vn').textContent=j.n}).catch(()=>{})</script>
 </body></html>
